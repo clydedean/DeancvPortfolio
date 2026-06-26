@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
           <div className="relative group">
             <div className="absolute -inset-4 border border-black/5 translate-x-4 translate-y-4 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500" />
             <img 
-              src="assets/my-portrait.jpg" 
+              src={`${import.meta.env.BASE_URL}assets/my-portrait.jpg`} /* image location */ 
               alt="Dean Clyde Villegas"
               className="w-full max-w-[400px] aspect-[4/5] object-cover grayscale contrast-125 brightness-90 hover:grayscale-0 transition-all duration-700"
               onError={(e) => {
