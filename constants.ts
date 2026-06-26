@@ -119,4 +119,4 @@ export const NAV_LINKS = [
   { name: 'Contact', href: '#contact' },
 ];
 
-export const RESUME_URL = "/resume.pdf";
+export const RESUME_URL = `${import.meta.env.BASE_URL}resume.pdf`;
